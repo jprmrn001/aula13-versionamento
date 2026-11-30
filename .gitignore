@@ -1,0 +1,19 @@
+# Dependencias
+venv/
+.venv/
+
+# Arquivos compilados e de build
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+
+# Variaveis de ambiente e segredos
+.env
+.env.*
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
